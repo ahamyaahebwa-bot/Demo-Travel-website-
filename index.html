@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurelia Travel | Your journey, thoughtfully planned</title>
+  <meta name="description" content="Travel consultancy and flight booking assistance. Let's make your next journey simpler.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+  <nav class="nav frost" aria-label="Main navigation">
+    <a href="index.html" class="brand"><span class="brand-mark">A</span><span>AURELIA<span class="brand-light"> TRAVEL</span></span></a>
+    <ul class="links"><li><a href="index.html" class="active" aria-current="page">Home</a></li><li><a href="services.html">Our services</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="about.html">About</a></li></ul>
+  </nav>
+  <button class="menu-btn frost" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar frost" id="menuPanel" aria-label="Homepage sections menu">
+    <div class="sidebar-head"><a href="index.html" class="brand"><span class="brand-mark">A</span><span>AURELIA<span class="brand-light"> TRAVEL</span></span></a><button class="close-btn" id="menuClose" aria-label="Close menu">&times;</button></div>
+    <p class="sidebar-note">A little help goes a long way.</p>
+    <nav class="sidebar-links" aria-label="Homepage sections">
+      <a href="index.html">Home</a><a href="services.html">Our services</a><a href="destinations.html">Explore destinations</a><a href="about.html">About us</a><a href="index.html#contact">Contact &amp; enquiries</a>
+    </nav>
+    <div class="sidebar-bottom"><span>TRAVEL WITH CONFIDENCE</span><p>Thoughtful guidance for wherever life takes you.</p></div>
+  </aside>
+</header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span></span> DISCOVER MORE. WORRY LESS.</p>
+        <h1 id="hero-title">The world is<br><em>closer than</em><br>you think.</h1>
+        <p class="hero-description">From finding the right flight to planning your next adventure, we're here to make your travel journey feel simpler.</p>
+        <div class="hero-actions"><a href="services.html#flight-booking" class="hero-btn hero-btn-primary">Plan your journey <span>↗</span></a><a href="#services" class="hero-btn hero-btn-secondary">Explore our services</a></div>
+      </div>
+      <div class="hero-side-note"><span class="hero-side-line"></span><span>YOUR JOURNEY, THOUGHTFULLY PLANNED</span></div>
+    </section>
+
+    <section class="wrap intro-strip">
+      <div><span class="eyebrow">A BETTER WAY TO TRAVEL</span><h2>Good journeys begin<br>with <em>good guidance.</em></h2></div>
+      <p>Travel can be exciting without being complicated. Get help navigating your options, arranging flights and preparing for the journey ahead.</p>
+    </section>
+
+    <section class="wrap services-section" id="services">
+      <div class="section-heading"><div><span class="eyebrow">HOW WE CAN HELP</span><h2>Travel support, <em>made personal.</em></h2></div><a class="text-link" href="services.html">View all services <span>↗</span></a></div>
+      <div class="service-grid">
+        <a class="service-card service-consult" href="services.html#consultancy"><div class="service-photo"></div><div class="service-card-content"><span class="card-number">01 / CONSULTANCY</span><h3>Travel<br>consultancy</h3><p>Thoughtful guidance to help you plan with clarity and confidence.</p><span class="circle-arrow">↗</span></div></a>
+        <a class="service-card service-flights" href="services.html#flight-booking"><div class="service-photo"></div><div class="service-card-content"><span class="card-number">02 / FLIGHT BOOKINGS</span><h3>Find your<br>next flight.</h3><p>Get assistance exploring flight options and arranging your ticket.</p><span class="circle-arrow">↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="destination-section" id="destinations">
+      <div class="wrap"><div class="section-heading light-heading"><div><span class="eyebrow">A WORLD OF POSSIBILITIES</span><h2>Where will you go <em>next?</em></h2></div><p>Whether it's business, a family visit or a new adventure, every destination starts with an idea.</p></div>
+        <div class="destination-grid">
+          <article class="destination-card dest-dubai"><div><span>UNITED ARAB EMIRATES</span><h3>Dubai</h3></div></article>
+          <article class="destination-card dest-doha"><div><span>QATAR</span><h3>Doha</h3></div></article>
+          <article class="destination-card dest-london"><div><span>UNITED KINGDOM</span><h3>London</h3></div></article>
+        </div>
+        <p class="destination-disclaimer">Destination examples for design preview. Availability and travel arrangements are subject to confirmation.</p>
+      </div>
+    </section>
+
+    <section class="wrap about-section" id="about">
+      <div class="about-image"><div class="about-image-caption"><span>GO FURTHER</span><strong>Make room<br>for what's next.</strong></div></div>
+      <div class="about-copy"><span class="eyebrow">THE AURELIA APPROACH</span><h2>More than a ticket.<br><em>A smoother journey.</em></h2><p>Every traveller has a different reason to go. Our aim is to offer helpful, human guidance as you explore your options and prepare to travel.</p><div class="promise-list"><div><span>01</span><p><strong>Personal guidance</strong><small>Support shaped around your travel needs.</small></p></div><div><span>02</span><p><strong>Clear communication</strong><small>Know what information is needed at each step.</small></p></div><div><span>03</span><p><strong>Journey support</strong><small>Help with enquiries from planning to booking.</small></p></div></div><a href="about.html" class="text-link">Get to know Aurelia <span>↗</span></a></div>
+    </section>
+
+    <section class="wrap contact-band" id="contact"><div><span class="eyebrow">LET'S GET YOU MOVING</span><h2>Your next journey<br>starts with a <em>conversation.</em></h2></div><a href="services.html#enquiry" class="contact-button">Make an enquiry <span>↗</span></a></section>
+  </main>
+
+  <footer class="foot"><div class="wrap foot-main"><div><a href="index.html" class="brand brand-footer"><span class="brand-mark">A</span><span>AURELIA<span class="brand-light"> TRAVEL</span></span></a><p>Thoughtful guidance for wherever life takes you.</p></div><div class="foot-links"><div><span>EXPLORE</span><a href="index.html">Home</a><a href="services.html">Our services</a><a href="destinations.html">Destinations</a></div><div><span>GET IN TOUCH</span><a href="index.html#contact">Contact us</a><a href="services.html#enquiry">Make an enquiry</a></div></div></div><div class="wrap foot-bottom"><span>© <span id="year"></span> Aurelia Travel. All rights reserved.</span><span>TRAVEL WITH CONFIDENCE.</span></div></footer>
+  <nav class="bottom frost" aria-label="Mobile navigation"><a href="index.html" class="active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a><a href="services.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="8"/></svg><span>Services</span></a><a href="destinations.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8z"/></svg><span>Explore</span></a><a href="about.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><span>About</span></a></nav>
+  <script src="js/main.js"></script>
+</body>
+</html>
